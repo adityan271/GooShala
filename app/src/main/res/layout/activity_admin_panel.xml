@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".donation_history"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_bg"
+    android:gravity="center">
+    <ImageView
+        android:layout_gravity="center"
+        android:layout_marginTop="100dp"
+        android:src="@drawable/logo"
+        android:layout_width="150dp"
+        android:layout_height="150dp"></ImageView>
+    <TextView
+        android:text="Admin Panel"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"></TextView>
+
+
+    <GridLayout
+        android:layout_marginTop="30dp"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="true"
+        android:padding="16dp"
+        android:rowCount="2"
+        android:columnCount="2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <!-- About Us Tab -->
+
+
+        <LinearLayout
+            android:layout_marginBottom="10dp"
+            android:id="@+id/allUsers"
+            android:background="@drawable/custom_et"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:padding="10dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            >
+            <ImageView
+                android:src="@drawable/profileuser"
+                android:layout_width="48dp"
+                android:layout_height="48dp"></ImageView>
+
+
+            <TextView
+                android:text="All Users"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="16dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"></TextView>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginBottom="10dp"
+            android:id="@+id/adminDonation"
+            android:background="@drawable/custom_et"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:padding="10dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            >
+            <ImageView
+                android:src="@drawable/donation"
+                android:layout_width="48dp"
+                android:layout_height="48dp"></ImageView>
+
+
+            <TextView
+                android:text="Donation History"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="16dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"></TextView>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_marginBottom="10dp"
+            android:id="@+id/adminMessages"
+            android:background="@drawable/custom_et"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:padding="10dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            >
+            <ImageView
+                android:src="@drawable/event"
+                android:layout_width="48dp"
+                android:layout_height="48dp"></ImageView>
+
+
+            <TextView
+                android:text="All messages"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="16dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"></TextView>
+        </LinearLayout>
+    </GridLayout>
+
+</LinearLayout>

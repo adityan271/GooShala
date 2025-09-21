@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".home_page"
+    android:background="@drawable/gradient_bg"
+    android:orientation="vertical"
+    >
+
+<!-- Nav bar with logo and name -->
+    <LinearLayout
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:src="@drawable/homelogo1"
+            android:layout_width="100dp"
+            android:layout_height="100dp"> </ImageView>
+
+
+        <TextView
+            android:textColor="#FFFFFF"
+            android:layout_marginLeft="50dp"
+            android:id="@+id/welcome"
+            android:layout_weight="1"
+            android:textSize="16dp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:text="welcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+        </TextView>
+
+
+
+    </LinearLayout>
+
+<!-- Main Body -->
+    <ScrollView
+        android:layout_weight="1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+<!-- Banner -->
+            <ViewFlipper
+                android:autoStart="true"
+                android:inAnimation="@android:anim/fade_in"
+                android:outAnimation="@android:anim/fade_out"
+                android:flipInterval="3000"
+                android:id="@+id/home_slider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="210dp"
+                    android:src="@drawable/banner1">
+
+                </ImageView>
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="210dp"
+                    android:src="@drawable/banner2">
+
+                </ImageView>
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="210dp"
+                    android:src="@drawable/banner1">
+
+                </ImageView>
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="210dp"
+                    android:src="@drawable/banner2">
+
+                </ImageView>
+
+            </ViewFlipper>
+
+        <GridLayout
+            android:alignmentMode="alignMargins"
+            android:useDefaultMargins="true"
+            android:padding="15dp"
+            android:rowCount="3"
+            android:columnCount="2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:background="@drawable/custom_et"
+                android:padding="10dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_height="120dp"
+                android:layout_width="120dp"
+                >
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/profileuser">
+                </ImageView>
+                <TextView
+                    android:text="Profile"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="16dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+
+            </LinearLayout>
+            <LinearLayout
+                android:background="@drawable/custom_et"
+                android:padding="10dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_height="120dp"
+                android:layout_width="120dp"
+                >
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/profileuser">
+                </ImageView>
+                <TextView
+                    android:text="Profile"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="16dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/gallery_img"
+                android:background="@drawable/custom_et"
+                android:padding="10dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_height="120dp"
+                android:layout_width="120dp"
+                >
+                <ImageView
+                    android:layout_width="108dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/galleryphoto5">
+                </ImageView>
+                <TextView
+                    android:text="Gallery"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="16dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+
+            </LinearLayout>
+            <LinearLayout
+                android:background="@drawable/custom_et"
+                android:padding="10dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_height="120dp"
+                android:layout_width="120dp"
+                >
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/profileuser">
+                </ImageView>
+                <TextView
+                    android:text="Profile"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="16dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/donation"
+                android:background="@drawable/custom_et"
+                android:padding="10dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_height="120dp"
+                android:layout_width="120dp"
+                >
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/donation">
+                </ImageView>
+                <TextView
+                    android:text="Donation"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="16dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/contact_us"
+                android:background="@drawable/custom_et"
+                android:padding="10dp"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_height="120dp"
+                android:layout_width="120dp"
+                >
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/profileuser">
+                </ImageView>
+                <TextView
+                    android:text="Contact us"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="16dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+                </TextView>
+
+            </LinearLayout>
+
+        </GridLayout>
+            
+        </LinearLayout>
+
+    </ScrollView>
+
+    <include
+        layout="@layout/footernav">
+    </include>
+    
+</LinearLayout>

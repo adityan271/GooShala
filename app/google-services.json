@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "891285124425",
+    "project_id": "gooshalaa",
+    "storage_bucket": "gooshalaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891285124425:android:f1fd3389cb16e6126e1698",
+        "android_client_info": {
+          "package_name": "com.example.gooshalaa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuSejSgzrCIP_LuSyP2aFzYNCea-78To4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

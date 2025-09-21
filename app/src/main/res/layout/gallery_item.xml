@@ -1,0 +1,8 @@
+<ImageView android:layout_width="150dp"
+    android:layout_height="150dp"
+    android:id="@+id/galleryImage"
+    android:layout_margin="5dp"
+    android:scaleType="centerCrop"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+</ImageView>
